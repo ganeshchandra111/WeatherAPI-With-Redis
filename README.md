@@ -71,3 +71,4 @@ http://localhost:3000/weather/london
 * Redis keys are stored using the city name
 
 
+https://roadmap.sh/projects/weather-api-wrapper-service
